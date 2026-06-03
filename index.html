@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trivia Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app">
+        <h1>Welcome to the Trivia Game!</h1>
+        <label for="category-select">Choose a category:</label>
+        <select id="category-select">
+            <option value="nfl">NFL</option>
+            <option value="mlb">MLB</option>
+            <option value="nba">NBA</option>
+            <option value="movies">Movies</option>
+        </select>
+
+        <button id="random-question-button">Get Random Question</button>
+
+        <section id="card">
+            <p class="category" id="question-category"></p>
+            <h2 id="question-text">Choose a category to begin.</h2>
+            <button id="show-answer-button" hidden>Show Answer</button>
+            <p class="answer" id="answer-text" hidden></p>
+        </section>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>
